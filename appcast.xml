@@ -3,22 +3,23 @@
     <channel>
         <title>镜藏 Lite</title>
         <item>
-            <title>1.23.182</title>
-            <pubDate>Fri, 20 Nov 2026 17:12:47 +0800</pubDate>
-            <sparkle:version>316</sparkle:version>
-            <sparkle:shortVersionString>1.23.182</sparkle:shortVersionString>
+            <title>1.23.195</title>
+            <pubDate>Wed, 02 Dec 2026 12:20:21 +0800</pubDate>
+            <sparkle:version>329</sparkle:version>
+            <sparkle:shortVersionString>1.23.195</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 镜藏 Lite 1.23.182 （316）／Native iPhone 1.18.150（241）
+            <description sparkle:format="markdown"><![CDATA[# 镜藏 Lite 1.23.195 （329）／Native iPhone 1.18.161（252）
 
-- Mac 修复直接进入瀑布流或自适应时内容区空白、必须先切到网格或列表才能显示的问题。图库始终保留可测量容器，并接受内容区实际宽度后重新分列，避免缩窗时用旧列宽撑挤侧边栏。
-- Mac 和 Native iPhone 的视图菜单统一按瀑布流、自适应、网格、列表排列。Mac 视频与照片浏览支持按 D 定位当前播放媒体，文本编辑时保留字母输入。
-- Native iPhone 在视频、照片、片段、标签内容和收藏集首页及详情补齐四种布局，复用现有图片、播放、选择、菜单和分页；切换布局不重载查询。编辑和手动排序继续使用原列表。
-- Mac 时间轴单击缩略图（含已保存片段区域）只定位并播放；右键对应片段的「编辑 IN／OUT…」及原有端点控件进入编辑，避免误开精调面板。
-- 本批继续包含 1.23.181 的缩略图缓存稳定性修复；锁定及真正切换资料库仍立即隐藏旧图片。
+- Mac 视频封面改为连续预览：鼠标停留时从当前位置播放，横向移动定位到新的时间；同一封面复用播放会话。右上角声音按钮默认静音，只控制封面预览，并记住本机偏好。
+- 离开封面、切换窗口或应用、开始主播放器播放时停止封面预览；加载期间先处理最新定位与声音偏好，定位失败恢复原封面。保留原片与片段的适用时间范围。
+- 修复同一媒体准备期间，旧的暂停意图覆盖后续双击播放指令的问题；准备完成按当前会话最新播放意图执行，保留来源、范围及被动恢复保护。
+- FCP 交付支持既有兼容编码的多音轨；按每条音源写声道数，混合声道或采样率交由实际媒体推导。片段导出保留备用音轨并校验输出，发现缺轨或布局变化时不生成 XML。
+- 多视频轨、AC-3／E-AC-3、纯音频多轨摘段等未支持情况继续明确报错，不自动丢轨、混音或新增转码行为；实际 FCP 导入与真实使用验收单独记录。
+- Native iPhone 配套更新共享播放模块，使用 Native 原位更新并保留 Application Container。资料库、原始媒体、数据库版本与同步协议保留。Mac 更新按正式发布流程交付，构建、安装、真实使用验收与发布结果分别记录。
 
 ]]></description>
-            <enclosure url="https://github.com/kenshane2026/Mirror-Lite-Updates/releases/latest/download/Mirror-Lite-Mac.zip" length="60302150" type="application/octet-stream" sparkle:edSignature="b+iZ2C/ueap6XqjubIt+gQpYD/met3XGha0Mj8qD5d7+ZvjIxXdGYWL0Ys25kQ2RHH46LgIVg9nh4TszWJqLAA=="/>
+            <enclosure url="https://github.com/kenshane2026/Mirror-Lite-Updates/releases/latest/download/Mirror-Lite-Mac.zip" length="61457982" type="application/octet-stream" sparkle:edSignature="x+yP4r9UsibO0IlRorCRiRFLmeLZu+g5RRh5Gn2/mvpXfDKPmgHIPpcHXvS308gh27kgqIR8Yh66HlH76dGPBA=="/>
         </item>
     </channel>
 </rss>
